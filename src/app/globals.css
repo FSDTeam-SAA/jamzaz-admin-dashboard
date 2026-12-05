@@ -1,0 +1,213 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --font-heading: var(--font-sans);
+}
+
+:root {
+  --radius: 0.625rem;
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+}
+
+.dark {
+  /* Background: Dark Navy #0F1117 */
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+
+  /* Primary: Cyan/Turquoise #00D4FF */
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+
+  /* Secondary: Purple/Magenta #9D00FF */
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+
+  /* Accent: Hot Pink #FF006E */
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  /* Chart colors matching brand palette */
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  /* Sidebar styling */
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+  /* Tailwind v4 no longer gives buttons a pointer cursor: bring it back everywhere. */
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]),
+  [role="switch"]:not(:disabled),
+  [role="radio"]:not(:disabled),
+  [role="tab"],
+  select,
+  summary,
+  label[for],
+  input[type="checkbox"],
+  input[type="radio"] {
+    cursor: pointer;
+  }
+  button:disabled,
+  [aria-disabled="true"] {
+    cursor: not-allowed;
+  }
+}
+/* React Quill (Legal Pages): dark theme to match the dashboard. */
+.legal-editor .ql-toolbar.ql-snow {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  border: 1px solid rgb(255 255 255 / 0.2);
+  border-radius: 0.75rem 0.75rem 0 0;
+  background: #0b1c1d;
+}
+.legal-editor .ql-container.ql-snow {
+  border: 1px solid rgb(255 255 255 / 0.2);
+  border-top: 0;
+  border-radius: 0 0 0.75rem 0.75rem;
+  background: #050b0c;
+  color: #e5e7eb;
+  font-family: inherit;
+  font-size: 1rem;
+}
+.legal-editor .ql-editor { min-height: 420px; line-height: 1.7; }
+.legal-editor .ql-editor h2 { margin: 1.25rem 0 0.5rem; color: #fff; font-size: 1.5rem; font-weight: 700; }
+.legal-editor .ql-editor h3 { margin: 1rem 0 0.4rem; color: #fff; font-size: 1.15rem; font-weight: 600; }
+.legal-editor .ql-editor p,
+.legal-editor .ql-editor li { margin-bottom: 0.35rem; }
+.legal-editor .ql-editor a { color: #00eaff; }
+.legal-editor .ql-editor blockquote { border-left: 3px solid #00eaff; padding-left: 1rem; color: #d1d5db; }
+.legal-editor .ql-editor.ql-blank::before { color: #6b7280; font-style: normal; }
+.legal-editor .ql-snow .ql-stroke { stroke: #d1d5db; }
+.legal-editor .ql-snow .ql-fill { fill: #d1d5db; }
+.legal-editor .ql-snow .ql-picker { color: #d1d5db; }
+.legal-editor .ql-snow button:hover .ql-stroke,
+.legal-editor .ql-snow button.ql-active .ql-stroke,
+.legal-editor .ql-snow .ql-picker-label:hover .ql-stroke,
+.legal-editor .ql-snow .ql-picker-label.ql-active .ql-stroke { stroke: #00eaff; }
+.legal-editor .ql-snow button:hover .ql-fill,
+.legal-editor .ql-snow button.ql-active .ql-fill { fill: #00eaff; }
+.legal-editor .ql-snow .ql-picker-label:hover,
+.legal-editor .ql-snow .ql-picker-label.ql-active,
+.legal-editor .ql-snow .ql-picker-item:hover,
+.legal-editor .ql-snow .ql-picker-item.ql-selected { color: #00eaff; }
+.legal-editor .ql-snow .ql-picker-options { background: #0b1c1d; border-color: rgb(255 255 255 / 0.2) !important; }
+.legal-editor .ql-snow .ql-tooltip {
+  z-index: 10;
+  border-color: rgb(255 255 255 / 0.2);
+  background: #0b1c1d;
+  color: #e5e7eb;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.5);
+}
+.legal-editor .ql-snow .ql-tooltip input[type="text"] { border-color: rgb(255 255 255 / 0.2); background: #050b0c; color: #fff; }
+.legal-editor .ql-snow .ql-tooltip a.ql-action,
+.legal-editor .ql-snow .ql-tooltip a.ql-remove { color: #00eaff; }
+
+/* Thin dark scrollbar for the admin sidebar */
+.admin-scroll { scrollbar-width: thin; scrollbar-color: rgb(255 255 255 / 0.15) transparent; }
+.admin-scroll::-webkit-scrollbar { width: 6px; }
+.admin-scroll::-webkit-scrollbar-track { background: transparent; }
+.admin-scroll::-webkit-scrollbar-thumb { background: rgb(255 255 255 / 0.15); border-radius: 9999px; }
+.admin-scroll::-webkit-scrollbar-thumb:hover { background: rgb(255 255 255 / 0.3); }
