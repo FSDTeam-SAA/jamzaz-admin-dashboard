@@ -69,7 +69,7 @@ export function ProductManagementSection() {
       <div className="space-y-2 px-1">
         <h2 className="text-2xl font-bold text-white sm:text-[32px]">Products</h2>
         <p className="max-w-3xl text-sm text-gray-400">
-          Every product that has appeared in a Top 5 list. Use Edit to fix a confusing name or move a product to another
+          Every product that has appeared in a Top 10 list. Use Edit to fix a confusing name or move a product to another
           category; the next data update will not undo your change.
         </p>
       </div>

@@ -123,7 +123,7 @@ function AddCategory() {
       <label htmlFor="new-category" className="font-semibold text-white">
         Add a category
       </label>
-      <p className="text-sm text-gray-400">It gets its own Top 5 on Amazon, eBay and Walmart from the next update.</p>
+      <p className="text-sm text-gray-400">It gets its own Top 10 on Amazon, eBay and Walmart from the next update.</p>
       <div className="mt-3 flex flex-col gap-2 sm:flex-row">
         <input
           id="new-category"
@@ -146,7 +146,7 @@ function AddCategory() {
   );
 }
 
-/** Product categories: each one is a Top 5 list per marketplace (Add-on plan). */
+/** Product categories: each one is a Top 10 list per marketplace (Add-on plan). */
 export function CategoriesSection() {
   const { data, isLoading, error, refetch } = useCategories();
 
@@ -155,7 +155,7 @@ export function CategoriesSection() {
       <div className="space-y-2 px-1">
         <h2 className="text-2xl font-bold text-white sm:text-[32px]">Categories</h2>
         <p className="max-w-3xl text-sm text-gray-400">
-          Each category has its own Top 5 list on every marketplace. Users on the Add-on plan can pick them.
+          Each category has its own Top 10 list on every marketplace. Users on the Add-on plan can pick them.
         </p>
       </div>
 

@@ -127,7 +127,7 @@ export function RefreshSection() {
       <div className="space-y-2 px-1">
         <h2 className="text-2xl font-bold text-white sm:text-[32px]">Product Data</h2>
         <p className="max-w-3xl text-sm text-gray-400">
-          TrendBurst collects the best-selling products from Amazon, eBay and Walmart every 48 hours and builds each Top 5 list.
+          TrendBurst collects the best-selling products from Amazon, eBay and Walmart every 48 hours and builds each Top 10 list.
           Here you can see when that last happened and start it by hand.
         </p>
       </div>
@@ -199,7 +199,7 @@ export function RefreshSection() {
                   <div key={s.marketplace} className="rounded-xl border border-white/10 p-4">
                     <p className="font-semibold text-white">{MARKETPLACE_LABEL[s.marketplace] ?? s.marketplace}</p>
                     <p className="mt-1 text-sm text-gray-300">
-                      {s.lists} Top 5 lists · {s.products} products
+                      {s.lists} Top 10 lists · {s.products} products
                     </p>
                     {s.failedLists > 0 ? (
                       <p className="mt-1 flex items-center gap-1 text-sm text-[#FBBF24]">
